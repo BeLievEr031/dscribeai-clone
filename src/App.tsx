@@ -108,7 +108,7 @@ function App() {
       <div className="min-h-screen">
         <div className="bg-primary/10 border-b mb-2">
           <div className="container mx-auto px-4 py-3">
-            <div className="flex items-center justify-center gap-2 text-sm">
+            {/* <div className="flex items-center justify-center gap-2 text-sm">
               <a
                 className="flex sm:hidden items-center gap-2 text-primary hover:underline font-medium"
                 href="#"
@@ -129,7 +129,7 @@ function App() {
                   Read more →
                 </a>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
         <main className="container mx-auto px-4 py-8">
